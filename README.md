@@ -74,7 +74,7 @@ How I tested it:
 │   └── schema.sql
 ├── screenshots/
 │   ├── landing/
-│   ├── login-register/
+│   ├── login+register/
 │   ├── courses/
 │   └── chat/
 ├── .env.example
