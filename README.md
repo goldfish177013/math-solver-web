@@ -14,8 +14,8 @@ Screenshots of each page (light and dark themes) are in the [`screenshots`](./sc
 
 ## Team project
 - Goal: students pick a course (e.g. Linear Algebra, Calculus), chat with an AI, and get step-by-step solutions with rendered math formulas.
-- Team: [number of members] students at VGU.
-- Status: **in development.** The web UI and database are working. [AI integration: describe the current status and who is responsible]
+- Team: 5 students at VGU.
+- Status: **working.** The web UI, database, and AI solver are integrated in the team repository. The AI component was built by a teammate, who fine-tuned a pretrained model. This repo contains only my parts (web UI, database, authentication).
 
 ## My role
 **Frontend / UI**
