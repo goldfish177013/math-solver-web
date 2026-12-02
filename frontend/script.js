@@ -1,8 +1,8 @@
 /* =========================================================================
    1. SUPABASE CONFIG, STATE & SHARED HELPERS
    ========================================================================= */
-const SUPABASE_URL = "https://rdtxlfzemxawfvhsdyci.supabase.co";
-const SUPABASE_KEY = "sb_publishable_EMOXW7jUISsGYXLl_eROMw_giJBKpIv";
+const SUPABASE_URL = "YOUR_SUPABASE_URL";
+const SUPABASE_KEY = "YOUR_SUPABASE_ANON_KEY";
 const db = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 const USERNAME_RE = /^[A-Za-z0-9_]{3,20}$/;
 
